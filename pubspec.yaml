@@ -1,0 +1,38 @@
+name: flight_booking_pro
+description: "SkyBook – A modern Flutter flight booking app."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Core packages
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2        # 👈 Required for ChangeNotifierProvider (state management)
+
+  # Optional (for extra UI polish later)
+  fluttertoast: ^8.2.4    # 👈 For success/error popups
+  intl: ^0.19.0           # 👈 For formatted dates (optional, but good to have)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/app_icon.png
+    - assets/images/flight1.jpg
+    - assets/images/flight2.jpg
+    - assets/images/flight3.jpg
+    - assets/images/flight4.jpg
+    - assets/images/flight5.jpg
+
+
