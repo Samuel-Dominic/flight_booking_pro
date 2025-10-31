@@ -1,16 +1,20 @@
-# flight_booking_pro
+# Flight Booking Pro ✈️
 
-A new Flutter project.
+Flight Booking Pro is a cross-platform flight management and booking application built using Flutter.  
+It offers users a seamless and responsive experience for searching, viewing, and booking flights through an intuitive and modern interface.
 
-## Getting Started
+## 🚀 Features
+- Browse available flights  
+- Book tickets securely  
+- View booking history  
+- Smooth animations and responsive UI  
 
-This project is a starting point for a Flutter application.
+## 🛠️ Tech Stack
+- **Flutter** for cross-platform UI  
+- **Dart** as the core programming language  
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📘 Getting Started
+To run this project locally:
+1. Clone this repository  
+   ```bash
+   git clone https://github.com/Samuel-Dominic/flight_booking_pro.git
